@@ -1,4 +1,4 @@
-## public ComplexFunction(Operation op, function p1, function p2)- make a new complexfunction fron 2 functions and operation. 
+### public ComplexFunction(Operation op, function p1, function p2)- make a new complexfunction fron 2 functions and operation. 
 ## public double f(double x)- return the value of this complexfunction at the point x. 
 ## public function initFromString(String s)- make a new complexfunction from a string, that include function and operation. ## public function copy()- copy this function and return a new function. 
 ## public void plus(function f1)- plus this function to the corrent function. 
