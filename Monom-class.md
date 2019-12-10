@@ -1,32 +1,32 @@
-## public Monom(double a, int b)- 
-בנאי שמקבל שני פרמטרים ומעדכן את המקדם ואת החזקה של המונום להיות ערכי הפרמטרים.
-## public Monom(Monom ot)- 
-בנאי מעתיק שמקבל מונום ומעדכן מונום חדש בערכי המונום שהתקבלו.
-## public double get_coefficient()-
- מתודה שמחזירה את ערך המקדם.
-## public int get_power()-
-מתודה שמחזירה את ערך החזקה
-## public Monom derivative()- 
-פונקציה שמחזירה את נגזרת המונום.
-## public double f(double x)- 
-פונקציה שמקבלת ערך איקס ומחזירה את ערך המונום לפיו.
-## public boolean isZero()- 
-פונקציה שמחזירה אמת אם ערכי המונום הם 0.
-## public Monom(String s)-  
-פונקציה שמקבלת מחרוזת והופכת את המחרוזת למונום.
-## public void add(Monom m)- 
-פונקציה שמקבלת מונום ומעדכנת את המונום הנוכחי להיות חיבור של שני המונומים . במידה ואין להם את אותה החזקה המונום שלנו לא משתנה.
-## public void sub(Monom m)-
- פונקציה שמקבלת מונום ומעדכנת את המונום הנוכחי להיות חיסור של שני המונומים . במידה ואין להם את אותה החזקה המונום שלנו לא משתנה.
-## public void multipy(Monom d)-  
-פונקציה שמקבלת מונום ומכפילה אותו במונום הנוכחי.
-## public String toString()- 
- פונקציה שמחזירה מונום בצורת: 
-## public void set_coefficient(double a)- 
-מתודה שמקבלת מספר ומעדכנת את המקדם של המונום בערך זה.
-## public void set_power(int p)- 
-מתודה שמקבלת מספר ומעדכנת את החזקה של המונום בערך זה.
-## private static Monom getNewZeroMonom()-
-פונקציה שמחזירה את מונום האפס.
-## public function initFromString(String s)
-פונקציה שמקבלת מחרוזת ובונה ממנו מונום.
+### public Monom(double a, int b)
+gets 2 params and make the first to be the monom's coefficient and the second to be the monom's power.  
+### public Monom(Monom ot)
+make new monom that same as the corrent monom.
+### public double get_coefficient()
+return the value of the monom's coefficient.
+### public int get_power()
+return the value of the monom's power.
+### public Monom derivative()
+return the derivate of the monom. 
+### public double f(double x)
+return the value of the monon with specific x.
+### public boolean isZero()
+return true if the corrent monom is zero.
+### public Monom(String s)
+make new monom from string.
+### public void add(Monom m)
+add two monoms with the same power.
+### public void sub(Monom m)
+Substract between two monoms with the same power.
+### public void multipy(Monom d)
+multiply monom d with the corrent monom.
+### public String toString()- 
+return monom form of ax^b.
+### public void set_coefficient(double a)-
+gets number and change the coefficient to be this number.
+### public void set_power(int p)
+gets number and change the power to be this number.
+### private static Monom getNewZeroMonom()
+return the zero Monom (0x^0).
+### public function initFromString(String s)
+make mew Monom from string.
