@@ -4,6 +4,7 @@
  make a new complexfunction fron 2 functions and operation. 
 ### public ComplexFunction(function f1)
  make a new complexfunction one function. 
+** the complex function realized by Nodes that have 4 params: function, left, right, operation.
 ### public double f(double x)
  return fRecurs. 
 ### private double fRecurs (Node n, double x)
