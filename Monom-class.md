@@ -17,7 +17,7 @@ make new monom from string.
 ### public void add(Monom m)
 add two monoms with the same power.
 ### public void sub(Monom m)
-Substract between two monoms with the same power.
+Subtract between two monoms with the same power.
 ### public void multipy(Monom d)
 multiply monom d with the corrent monom.
 ### public String toString()- 
