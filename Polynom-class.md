@@ -1,42 +1,35 @@
 
-## Public Polynom (Srting s) 
-בנאי שמקבל מחרוזת של פולינום והופך אותו לרשימה מקושרת של מונומים.
-## Private void addToList(Monom m) 
-פונקציה שאנחנו הוספנו שמקבלת מונום ומכניסה אותו לרשימה המקושרת המובנת.
-## Public String toString(Monom m) 
-פונקציה שמחזירה מחרוזת שמכילה פולינום.
-## Public double f(double x) 
-פונקציה שמקבלת ערך של איקס ומחזירה את ערך הפולינום לפיו.
-## Public void add(Polynom_able p1) 
-פונקציה שמקבלת פולינום ומוסיפה אותו לפולינום הנוכחי.
-## Public void add(Monom m1) 
-פונקציה שמקבלת מונום ומוסיפה אותו לפולינום הנוכחי.
-## Public void substract(Polynom_able p1) 
-פונקציה שמקבלת פולינום ומחסרת אותו מהפולינום הנוכחי.
-## Public void multiply(Polynom_able p1) :
-פונקציה שמקבלת פולינום וכופלת אותו בפולינום הנוכחי.
-## Public Boolean equals(Polynom_able p1) :
-פונקציה שמשווה בין הפולינום הנוכחי לבין אובייקט אחר ומחזירה אמת אם הם שווים ושקר אחרת.
-## Public Boolean isZero() :
-פונקציה שבודקת האם הפולינום הוא פולינום האפס.
-## Public double root(double x0, double x1, double eps) :
-פונקציה שמקבלת שתי נקודות על הציר ומחשבת את ערך הביניים שלהם, כלומר אתx   שעבורו ערך הפונקציה מתאפסת.
-## Public Polynom_able copy() :
-פונקציה שמעתיקה את הפולינום הנוכחי.
-## Public Polynom_able derivative() :
-פונקציה שמחזירה את הנגזרת של הפולינום.
-## Public double area(double x0, double x1, double eps) 
-,פונקציה שמקבלת שתי נקודות על הציר ומחזירה את השטח הכלוא ביניהן.
-במידה והשטח נמצא מעל ציר האיקס
-## Public Iterator<Monom> iterator() 
-פונקציה שמחזירה מצביע לראש הרשימה המקושרת.
-## Public void multiply(Monom m1) 
-פונקציה שמקבלת מונום ומכפילה אותו בפולינום.
-## public function initFromString(String s)
-פונקציה שמקבלת מחרוזת ובונה ממנו פולינום 
-
-
-
-
-
-
+### Public Polynom (Srting s) 
+ gets string of polynom and make a linkedList in type of monom.
+### Private void addToList(Monom m) 
+ gets monom and add it to the linkedList.
+### Public String toString(Monom m) 
+return string from the corrent polynom
+### Public double f(double x) 
+return the value of the monon with specific x.
+### Public void add(Polynom_able p1) 
+add the corrent polynom to another one.
+### Public void add(Monom m1) 
+add monom to the corrent polynom.
+### Public void substract(Polynom_able p1) 
+subtract polynom from the corrent polynom.
+### Public void multiply(Polynom_able p1) :
+multiply two polynoms.
+### Public Boolean equals(Polynom_able p1) :
+return true if the two polynoms are equals. 
+### Public Boolean isZero() 
+return true if this polynom is 0.
+### Public double root(double x0, double x1, double eps) 
+return the value of x when f(x)=0 (f is the corrent polynom).
+### Public Polynom_able copy() 
+deep copy of the corrent polynom.
+### Public Polynom_able derivative() 
+return the polynom's derivate.
+### Public double area(double x0, double x1, double eps) 
+return the area between two functions (forms os polynom) only if it over the x axis.
+### Public Iterator<Monom> iterator() 
+return pointer to the head of the linkedList.
+### Public void multiply(Monom m1) 
+multiply polynom and monom.
+### public function initFromString(String s)
+make new polynom from string.
