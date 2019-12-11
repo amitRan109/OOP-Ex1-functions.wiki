@@ -30,3 +30,5 @@ gets number and change the power to be this number.
 return the zero Monom (0x^0).
 ### public function initFromString(String s)
 make mew Monom from string.
+###public boolean equals (Monom m1)
+return true if the two monoms are equals
